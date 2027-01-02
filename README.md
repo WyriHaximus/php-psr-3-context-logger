@@ -40,7 +40,7 @@ Please see [CONTRIBUTING](CONTRIBUTING.md) for details.
 
 ## License
 
-Copyright 2026 Cees-Jan Kiewiet
+Copyright 2027 Cees-Jan Kiewiet
 
 Permission is hereby granted, free of charge, to any person
 obtaining a copy of this software and associated documentation
